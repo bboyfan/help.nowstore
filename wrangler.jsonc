@@ -1,0 +1,27 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "nowstore-help",
+  "compatibility_date": "2026-11-30",
+  "build": {
+    "command": "npm run build"
+  },
+  "routes": [
+    {
+      "pattern": "help.nowstore.app",
+      "custom_domain": true
+    }
+  ],
+  "workers_dev": false,
+  "preview_urls": true,
+  "assets": {
+    "directory": "./dist",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  },
+  "observability": {
+    "enabled": true,
+    "traces": {
+      "enabled": true
+    }
+  }
+}
