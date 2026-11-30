@@ -1,39 +1,36 @@
 # NOW Store 說明中心
 
-商家版 Help 使用 Astro Starlight，內容以台灣繁體中文撰寫。
+NOW Store 是為品牌與商家打造的電商平台，讓你建立品牌官網、管理商品與訂單，並與 AI 協作處理日常店務。
 
-- [NOW Store 官方網站](https://nowstore.app/)
-- [NOW Store 說明中心](https://help.nowstore.app/)
-- [AI 文件索引（llms.txt）](https://help.nowstore.app/llms.txt)
+這裡收錄 NOW Store 的商家操作指南。無論你正在準備開店，或已經開始經營商店，都可以找到各項功能的使用方式與常見問題說明。
 
-## 開發
+**[前往 NOW Store 說明中心 →](https://help.nowstore.app/)**
 
-使用 Node.js 24（LTS）。
+[官方網站](https://nowstore.app/) · [商店網站](https://nowstore.app/online-store/) · [AI 店務協作](https://nowstore.app/ai-commerce/) · [方案價格](https://nowstore.app/pricing/)
 
-```sh
-npm ci
-npm run dev
-npm run build
-```
+## 探索使用指南
 
-本機預覽正式建置：`npm run preview`。
+| 主題 | 開始閱讀 |
+| --- | --- |
+| 開始使用 | [建立商店與登入帳號](https://help.nowstore.app/getting-started/register-login/)、[開始設定商店](https://help.nowstore.app/getting-started/store-setup/) |
+| 商店設定 | [金流與物流串接](https://help.nowstore.app/settings/provider-connections/)、[付款方式](https://help.nowstore.app/settings/payment-methods/)、[配送方式與運費](https://help.nowstore.app/settings/shipping/) |
+| 商品與庫存 | [新增與管理商品](https://help.nowstore.app/products/add-products/)、[價格、庫存與預購](https://help.nowstore.app/products/inventory-and-pricing/) |
+| 訂單管理 | [管理訂單](https://help.nowstore.app/orders/manage-orders/)、[出貨與託運追蹤](https://help.nowstore.app/orders/fulfillment/) |
+| 顧客管理 | [查看商店會員](https://help.nowstore.app/customers/members/)、[管理商品評論](https://help.nowstore.app/customers/reviews/) |
+| 網站設計 | [自訂商店主題](https://help.nowstore.app/website/customize-theme/)、[頁面編輯器](https://help.nowstore.app/website/page-builder/) |
+| 行銷與分析 | [團購活動](https://help.nowstore.app/marketing/campaigns/)、[優惠活動與優惠碼](https://help.nowstore.app/marketing/promotions/)、[商店報表](https://help.nowstore.app/analytics/reports/) |
+| AI 協作 | [連結 AI 與管理授權](https://help.nowstore.app/ai/connect-ai/)、[使用 AI 協助日常店務](https://help.nowstore.app/ai/daily-operations/) |
 
-## 寫作
+## 使用 AI 閱讀說明文件
 
-先閱讀 [WRITING_GUIDE.md](WRITING_GUIDE.md) 與 [AGENTS.md](AGENTS.md)。商家文章存於 `src/content/docs/`，使用 Markdown frontmatter 的 `title`、`description`。H1 由網站產生；正文從段落或 H2 開始。
+除了網頁版說明中心，你也可以提供 [AI 文件索引（llms.txt）](https://help.nowstore.app/llms.txt) 給 AI 助理，協助它查找相關操作指南。
 
-`draft: true` 僅排除網站建置、搜尋與 AI 索引，**不是保密機制**。未準備公開的內容、內部查證紀錄與真實商家或顧客資料，請留在私有工作區，不要提交至此 repo 的任何分支。已提供且操作可確認的功能依正常使用情境完成文件。
+## 提供文件建議
 
-若要回報文件錯誤或提出修改，請附上說明文章的網址及建議的文字；不要在公開 Issue 或 Pull Request 貼上密碼、金鑰、真實訂單或顧客個資。商店個別問題請使用[客服支援](https://help.nowstore.app/account/support/)。
+如果你發現說明有錯誤、操作步驟不清楚，或希望補充某項功能的教學，歡迎透過 [GitHub Issues](https://github.com/bboyfan/help.nowstore/issues) 提出建議，或直接提交文件修改。請附上相關文章連結與建議內容；撰寫或修改文章時請參考[寫作規範](WRITING_GUIDE.md)。
 
-### 搜尋與 AI
+請勿在公開討論中提供密碼、金鑰、訂單或顧客個人資料。
 
-Starlight 依 `site` 產生正式網站的 sitemap；`public/robots.txt` 提供 sitemap 入口。Cloudflare 靜態資源的 `_headers` 將 Markdown 對應至正式 HTML 網址，並避免預覽網址被搜尋引擎收錄。
+## 需要其他協助？
 
-同一份文章自動產生 HTML、相對應的 `.md` 文件與簡短的 `/llms.txt` 索引。首頁的 Markdown 位於 `/index.md`。不另維護一套 AI 正文。
-
-## 部署
-
-使用 Cloudflare Workers Static Assets（Worker 名稱 `nowstore-help`，設定於 `wrangler.jsonc`），建置命令 `npm run build`、靜態輸出目錄 `dist/`，自訂網域為 `https://help.nowstore.app`（見 `astro.config.mjs`）。
-
-本機以 Workers 環境預覽：`npx wrangler dev`。推送至 `main` 分支時由 Cloudflare Workers Builds 自動執行 `npx wrangler deploy` 更新部署。
+如果你有商店、帳號、帳務或訂單相關問題，請參考[聯絡 NOW Store 客服](https://help.nowstore.app/account/support/)。
