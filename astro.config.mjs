@@ -24,6 +24,7 @@ export default defineConfig({
       sidebar: [
         { label: '首頁', slug: '' },
         { label: '開始使用', items: [{ autogenerate: { directory: 'getting-started' } }] },
+        { label: 'AI 協作', items: [{ autogenerate: { directory: 'ai' } }] },
         { label: '商店設定', items: [
           { autogenerate: { directory: 'settings' } },
           { label: '供應商串接', items: [{ autogenerate: { directory: 'providers' } }], collapsed: true },
@@ -35,7 +36,6 @@ export default defineConfig({
         { label: '行銷', items: [{ autogenerate: { directory: 'marketing' } }] },
         { label: '數據分析', items: [{ autogenerate: { directory: 'analytics' } }] },
         { label: '帳號與支援', items: [{ autogenerate: { directory: 'account' } }] },
-        { label: 'AI 協作', items: [{ autogenerate: { directory: 'ai' } }] },
       ],
     }),
   ],
