@@ -3,15 +3,29 @@ title: NOW Store 說明中心
 description: 查找商店設定、商品、訂單、會員、網站設計、行銷及 AI 協作的操作指南。
 ---
 
-你可以在 NOW Store 商店後台管理商品與日常店務，也可以在授權的範圍內使用 AI 協助工作。
+NOW Store 讓你建立品牌網站、管理商品與訂單，也能將常用的 AI App 透過 MCP 連結商店，用對話完成開店設定及日常店務。
 
 使用上方搜尋功能尋找問題，或依你要完成的工作閱讀以下說明。如果你還在評估開店，可以先到 [NOW Store 官方網站](https://nowstore.app/) 了解服務、[商店網站](https://nowstore.app/online-store/)、[AI 店務協作](https://nowstore.app/ai-commerce/)及[方案價格](https://nowstore.app/pricing/)。
 
 ## 開始使用
 
+第一次使用 NOW Store？建立商店後，推薦先連結你的 AI App，讓 AI 幫你規劃網站、準備商品及檢查設定進度，快速開始開店。
+
+- [使用 AI 快速設定商店](/ai/setup-store/)：連線後依開店任務準備商品、首頁及設定，包含可直接使用的提示詞。
+
 - [建立商店與登入帳號](/getting-started/register-login/)：註冊、建立第一間商店、登入與驗證。
 - [建立與切換商店](/getting-started/multiple-stores/)：使用同一帳號管理不同商店。
 - [開始設定商店](/getting-started/store-setup/)：依序完成設定，做好開始接單的準備。
+
+## AI 協作
+
+- [開始使用 AI 協作](/ai/overview/)：了解 NOW Store MCP 能做什麼，從連線到第一項工作。
+- [在 AI App 中加入 NOW Store](/ai/app-connections/)：在 Claude、Codex 或 ChatGPT 設定連線。
+- [連結 AI 與管理授權](/ai/connect-ai/)：選擇適合的權限並管理連線。
+- [使用 AI 快速設定商店](/ai/setup-store/)：從品牌資料、商品草稿到首頁設計與開店檢查。
+- [使用 AI 協助日常店務](/ai/daily-operations/)：商品、訂單、行銷及營運分析的對話範例。
+- [管理 Store Memory](/ai/store-memory/)：保存品牌背景及經營偏好，供已授權的 AI 使用。
+- [審查與核准 AI 操作](/ai/approve-actions/)：確認需核准的操作並追蹤結果。
 
 ## 商店設定
 
@@ -82,11 +96,3 @@ description: 查找商店設定、商品、訂單、會員、網站設計、行�
 - [保護商店後台帳號](/account/account-security/)：個人資料、Google 登入及雙重驗證。
 - [管理商店方案與帳務](/account/billing/)：查看方案、綁卡、管理續費及交易服務費。
 - [聯絡 NOW Store 客服](/account/support/)：建立案件、補充資料及查看回覆。
-
-## AI 協作
-
-- [連結 AI 與管理授權](/ai/connect-ai/)：選擇允許 AI 查詢或管理哪些商店資料。
-- [使用 AI 協助日常店務](/ai/daily-operations/)：查詢訂單、掌握店務狀態，並確認操作結果。
-- [管理 Store Memory](/ai/store-memory/)：建立、確認和更新供 AI 讀取的商店記憶。
-- [在 AI App 中加入 NOW Store](/ai/app-connections/)：設定 MCP 連線與手動 Token。
-- [審查與核准 AI 操作](/ai/approve-actions/)：審閱、核准、拒絕與追蹤操作結果。

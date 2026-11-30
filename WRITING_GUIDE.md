@@ -152,7 +152,7 @@ FAQ 不是每篇的必備章節。不重複文章已回答的內容；只保留�
 
 ## 7. AI 協作如何融入 Help
 
-Shopify Help 在相關操作附近加入 Sidekick 協助方式，另外維護 AI 能力、使用限制和第三方 AI 連線說明。NOW Store 採相同的內容組織；實際能力及權限仍以 NOW Store 為準，不沿用 Shopify 的能力清單。
+以 Shopify Help 的第三方 AI 連線、授權及使用限制，以及 Pinzap MCP 的分 App 設定與任務提示詞為參考。NOW Store 將 AI 協作放在開始使用之後，並在商店建立完成、開始設定等適當位置引導商家連結 MCP。外部 AI App 直連 NOW Store 是推薦的快速開店方式；不要只把它描述為選用的日常查詢工具。實際能力及權限仍以 NOW Store 為準，不沿用其他平台的能力或註冊流程。
 
 **產品邊界：** NOW Store 不提供內建 AI Agent 或聊天介面。商家在外部 AI App 中透過 MCP 連結及授權商店，並在商店後台管理連線、授權、核准及 Store Memory；後台的 **AI Agent** 選單是管理入口，不是對話介面。建立商店流程不包含 AI 偏好選擇或 AI 連線步驟；不得因產品 repo 存有相關畫面、狀態或實作便將其當成現行商家流程。已確認的產品決策與程式碼不一致時，回報差異並依已確認決策撰寫。
 
@@ -168,7 +168,7 @@ Shopify Help 在相關操作附近加入 Sidekick 協助方式，另外維護 AI
 
 ### AI 協作專區
 
-集中說明連線方式、可存取的資料、授權及團隊權限、可執行及不可執行的任務、核准與撤銷、如何審查結果，以及使用第三方 AI 時的資料分享與責任。只描述已確認的實際能力和政策。若使用情境不同，分清楚查詢、建議、草稿、等待核准、提交、部分成功與實際完成等狀態。
+集中說明依 AI App 的連線方式、確認連線、授權及團隊權限、可執行及不可執行的任務、開店與日常工作提示詞、核准與撤銷、如何審查結果，以及使用第三方 AI 時的資料分享與責任。只描述已確認的實際能力和政策。依現行操作核准規則區分一般寫入與需要額外核准的操作，不暗示每次改價或發布都會跳出核准畫面。若使用情境不同，分清楚查詢、建議、草稿、等待核准、提交、部分成功與實際完成等狀態。AI App 的介面與資格限制以各服務的最新官方說明為準；不得把外部 App 的限制寫成 NOW Store 本身限制。
 
 權限不足時使用正常的授權／團隊管理路徑；核准拒絕時停止；外部結果不明時先查狀態。
 
@@ -228,9 +228,12 @@ Shopify Help 只決定寫法，NOW Store 的行為必須從自身產品查證。
 | [Troubleshooting checkout payment issues](https://help.shopify.com/en/manual/checkout-settings/troubleshooting-checkout-payments) | 依訊息、症狀及影響範圍分流診斷，說明何時查詢第三方或聯絡支援。 |
 | [General checklist for starting a new Shopify store](https://help.shopify.com/en/manual/intro-to-shopify/initial-setup/new-to-shopify-checklists/general-checklist) | 開店指南依工作順序排列，將詳細操作連出，並在相關任務加入 AI 建議。 |
 | [Getting help and guidance from Sidekick](https://help.shopify.com/en/manual/ai-powered-tools/sidekick/help-and-guidance) | 具體說明 AI 能力、自然語言範例、草稿、審查及發布。 |
+| [Building and managing your store with third-party AI tools](https://help.shopify.com/en/manual/ai-powered-tools/connecting-ai-tools)／[Authorizing AI tool access](https://help.shopify.com/en/manual/ai-powered-tools/connecting-ai-tools/authorizing-access) | 把 AI 開店及營運當成完整任務；提供分工具連線、選擇商店、授權、切換和撤銷。 |
 | [Considerations for using third-party AI tools](https://help.shopify.com/en/manual/ai-powered-tools/connecting-ai-tools/considerations) | 集中說明外部 AI 的資料存取、授權與操作限制，不在每篇一般操作中重複。 |
 
 ### 台灣使用情境與 Agent 閱讀的補充資料
+
+[Pinzap MCP 功能與使用說明](https://pinzap.zendesk.com/hc/zh-tw/articles/60904470194201)及[Codex、Claude 安裝教學](https://pinzap.zendesk.com/hc/zh-tw/articles/60904701324441)：以商家工作與提示詞對照，將不同 AI App 的入口、首次只讀測試及結果核對分開說明。
 
 台灣平台用於檢查在地術語、閱讀習慣及例外情境，也參考 SHOPLINE 的[優惠設定範例](https://support.shoplineapp.com/hc/zh-tw/articles/208775796)及[網域設定](https://support.shoplineapp.com/hc/zh-tw/articles/900003319686)的具體營運情境與欄位對照；不作為強制文章模板。
 [WACA](https://www.waca.net/support/id/123)、[SHOPLINE](https://support.shoplineapp.com/hc/zh-tw/articles/208614546)、[CYBERBIZ](https://help.cyberbiz.io/ec/orders/basics/edit-order-content/)、[meepShop](https://supportmeepshop.com/knowledgebase/%E5%95%86%E5%93%81%E8%A6%8F%E6%A0%BC%E6%8E%92%E5%BA%8F/)、[SurveyCake](https://www.surveycake.com/help-center/setup)、[Ragic](https://www.ragic.com/intl/zh-TW/doc/37/creating-a-ragic-sheet)、[Portaly](https://portaly.cc/blog/digital-goods)。
