@@ -10,5 +10,10 @@ export function markdownSlug(entry: CollectionEntry<'docs'>) {
 }
 
 export function markdownBody(entry: CollectionEntry<'docs'>) {
-  return `# ${entry.data.title}\n\n${entry.body?.trim() ?? ''}\n`;
+  // Source-only image paths are not valid URLs in the published Markdown.
+  const body = (entry.body ?? '').replace(
+    /^!\[([^\]\r\n]+)\]\((?:\.\.\/)+assets\/screenshots\/[^)\r\n]+\)$/gm,
+    '圖示：$1',
+  ).trim();
+  return `# ${entry.data.title}\n\n${body}\n`;
 }
