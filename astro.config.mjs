@@ -8,10 +8,19 @@ export default defineConfig({
     starlight({
       title: 'NOW Store 說明中心',
       description: '了解如何使用 NOW Store 設定商店、管理商品、處理訂單及與 AI 協作。',
+      favicon: '/favicon.svg',
+      head: [
+        { tag: 'meta', attrs: { name: 'theme-color', content: '#ffffff' } },
+      ],
       locales: {
         root: { label: '繁體中文', lang: 'zh-TW' },
       },
       customCss: ['./src/styles/custom.css'],
+      components: {
+        SiteTitle: './src/components/SiteTitle.astro',
+        ThemeProvider: './src/components/ThemeProvider.astro',
+        ThemeSelect: './src/components/ThemeSelect.astro',
+      },
       sidebar: [
         { label: '首頁', slug: '' },
         { label: '開始使用', items: [{ autogenerate: { directory: 'getting-started' } }] },

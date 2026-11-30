@@ -1,14 +1,58 @@
-/* Minimal brand accent only. No custom fonts, no heavy overrides.
-   Prioritizes readability over matching nowstore.app exactly. */
-:root {
-  --sl-color-accent-low: #d4e3f8;
-  --sl-color-accent: #174EA6;
-  --sl-color-accent-high: #0F2747;
+/* Light-mode-only NOW Store Help Center theme.
+   Continues nowstore.app and NOW Console tokens while keeping docs fast and readable. */
+:root,
+:root[data-theme='light'],
+::backdrop,
+[data-theme='light'] ::backdrop {
+  color-scheme: light;
 
-  /* Slightly narrower content for long-form reading */
-  --sl-content-width: 45rem;
+  /* NOW brand palette (brand.css / console-tokens.css) */
+  --sl-color-accent-low: #eaf1fc;
+  --sl-color-accent: #174ea6;
+  --sl-color-accent-high: #0f2747;
+
+  /* Warm neutral surfaces & ink */
+  --sl-color-white: #0f2747;
+  --sl-color-gray-1: #0f2747;
+  --sl-color-gray-2: #2c3545;
+  --sl-color-gray-3: #626675;
+  --sl-color-gray-4: #8c919e;
+  --sl-color-gray-5: #e6e2da;
+  --sl-color-gray-6: #f4f3f1;
+  --sl-color-gray-7: #faf9f6;
+  --sl-color-black: #ffffff;
+
+  /* Semantic roles */
+  --sl-color-text: var(--sl-color-gray-2);
+  --sl-color-text-accent: var(--sl-color-accent);
+  --sl-color-text-invert: var(--sl-color-black);
+  --sl-color-bg: var(--sl-color-black);
+  --sl-color-bg-nav: var(--sl-color-gray-7);
+  --sl-color-bg-sidebar: var(--sl-color-black);
+  --sl-color-bg-inline-code: var(--sl-color-gray-6);
+  --sl-color-bg-accent: var(--sl-color-accent);
+  --sl-color-hairline-light: var(--sl-color-gray-5);
+  --sl-color-hairline: var(--sl-color-gray-5);
+  --sl-color-hairline-shade: var(--sl-color-gray-5);
+
+  /* Align note callouts with NOW blue */
+  --sl-color-blue-low: #eaf1fc;
+  --sl-color-blue: #174ea6;
+  --sl-color-blue-high: #0f2747;
+
+  /* Zero-download Traditional Chinese system font stack */
+  --sl-font: 'PingFang TC', 'Noto Sans TC', 'Noto Sans CJK TC', 'Microsoft JhengHei',
+    -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --sl-line-height: 1.8;
+  --sl-line-height-headings: 1.3;
 }
 
-:root[data-theme='dark'] {
-  --sl-color-accent: #5b8def;
+/* Remove orphan header divider when no social icons are configured */
+.social-icons:empty {
+  display: none;
+}
+
+/* Keep focus ring aligned with NOW blue */
+:focus-visible {
+  outline-color: var(--sl-color-accent);
 }
