@@ -7,13 +7,16 @@ export default defineConfig({
   integrations: [
     starlight({
       title: 'NOW Store 說明中心',
-      description: '了解如何使用 NOW Store 管理商店、商品、訂單及與 AI 協作。',
+      description: '了解如何使用 NOW Store 設定商店、管理商品、處理訂單及與 AI 協作。',
       locales: {
         root: { label: '繁體中文', lang: 'zh-TW' },
       },
       sidebar: [
         { label: '首頁', slug: '' },
+        { label: '商店設定', items: [{ autogenerate: { directory: 'settings' } }] },
         { label: '商品', items: [{ autogenerate: { directory: 'products' } }] },
+        { label: '訂單', items: [{ autogenerate: { directory: 'orders' } }] },
+        { label: '顧客', items: [{ autogenerate: { directory: 'customers' } }] },
         { label: 'AI 協作', items: [{ autogenerate: { directory: 'ai' } }] },
       ],
     }),
