@@ -7,9 +7,19 @@ description: 查找商店設定、商品、訂單、會員、網站設計、行�
 
 使用上方搜尋功能尋找問題，或依你要完成的工作閱讀以下說明。
 
+## 開始使用
+
+- [開始設定商店](/getting-started/store-setup/)：依序完成設定，做好開始接單的準備。
+
 ## 商店設定
 
+- [設定商店基本資料與政策](/settings/general/)：設定商店識別、聯絡資訊、語系及購物政策。
 - [設定銷售市場與交易幣別](/settings/sales-markets/)：新增商品前，先確認商店的銷售國家與幣別。
+- [設定自訂網域](/settings/domains/)：管理自訂網域並確認可使用狀態。
+- [設定付款方式](/settings/payment-methods/)及[設定配送方式與運費](/settings/shipping/)：管理付款、配送、運費與免運門檻。
+- [限制特定商品的付款或配送方式](/settings/purchase-restrictions/)：設定不適用的付款或配送選項。
+- [設定發票處理方式](/settings/invoices/)：管理發票資訊與人工發票紀錄。
+- [查看系統通知](/settings/notifications/)及[自訂系統信件外觀與內容](/settings/email-templates/)：管理寄送紀錄、信件品牌與模板。
 
 ## 商品
 
@@ -40,6 +50,10 @@ description: 查找商店設定、商品、訂單、會員、網站設計、行�
 
 - [建立與管理團購活動](/marketing/campaigns/)：設定活動商品、售價、庫存與時間。
 - [建立優惠活動與優惠碼](/marketing/promotions/)：建立折扣、贈品及免運，設定優惠併用規則。
+
+## 數據分析
+
+- [查看及了解商店報表](/analytics/reports/)：了解訂單、收款、商品、顧客及退款指標。
 
 ## AI 協作
 
