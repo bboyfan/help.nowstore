@@ -1,0 +1,27 @@
+# NOW Store 說明中心
+
+商家版 Help 使用 Astro Starlight，內容以台灣繁體中文撰寫。
+
+## 開發
+
+使用 Node.js 24（LTS）。
+
+```sh
+npm ci
+npm run dev
+npm run build
+```
+
+本機預覽正式建置：`npm run preview`。
+
+## 寫作
+
+先閱讀 [WRITING_GUIDE.md](WRITING_GUIDE.md) 與 [AGENTS.md](AGENTS.md)。商家文章存於 `src/content/docs/`，使用 Markdown frontmatter 的 `title`、`description`。H1 由網站產生；正文從段落或 H2 開始。
+
+尚未確認商家可用的功能設為 `draft: true`，不納入正式建置、搜尋與 AI 索引。確認可發布後移除草稿設定，並視需要在 `astro.config.mjs` 新增導覽分類。
+
+同一份文章自動產生 HTML、相對應的 `.md` 文件與簡短的 `/llms.txt` 索引。首頁的 Markdown 位於 `/index.md`。不另維護一套 AI 正文。
+
+## 部署
+
+建置命令：`npm run build`；靜態輸出目錄：`dist/`。可交由 Cloudflare Workers Static Assets 提供靜態網站。正式發布及自訂網域設定另行確認。預定 canonical URL 為 `https://help.nowstore.app`（見 `astro.config.mjs`）。
