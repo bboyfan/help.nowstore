@@ -22,6 +22,10 @@ description: 查找商店設定、商品、訂單、會員、網站設計、行�
 - [設定發票處理方式](/settings/invoices/)及[串接電子發票服務](/settings/electronic-invoices/)：管理發票資訊、人工發票紀錄及電子發票服務。
 - [設定系統信件寄件地址](/settings/notification-sender/)：設定寄件顯示名稱、回覆信箱及自有網域。
 - [查看系統通知](/settings/notifications/)及[自訂系統信件外觀與內容](/settings/email-templates/)：管理寄送紀錄、信件品牌與模板。
+- [設定接單與結帳方式](/settings/checkout-access/)及[設定會員 Google 登入](/settings/customer-google-login/)：管理接單、訪客與會員結帳及含稅標價。
+- [設定行銷追蹤](/settings/marketing-tracking/)及[設定商品通路](/settings/product-channels/)：設定外部追蹤及商品 Feed。
+- [設定搜尋引擎與社群分享](/settings/search-engine/)及[連接 Google Search Console](/settings/google-search-console/)：管理搜尋、分享、收錄與網站驗證。
+- [邀請及管理團隊成員](/settings/team-management/)及[建立及管理商店 API 金鑰](/settings/store-api/)：管理商店操作權限與外部系統連接。
 
 ## 商品
 
@@ -39,6 +43,7 @@ description: 查找商店設定、商品、訂單、會員、網站設計、行�
 ## 顧客
 
 - [查看商店會員](/customers/members/)：查找已註冊會員及其訂單紀錄。
+- [收集與管理商品評論](/customers/reviews/)：管理評論邀請、公開狀態及回饋優惠。
 
 ## 網站設計
 
@@ -48,6 +53,7 @@ description: 查找商店設定、商品、訂單、會員、網站設計、行�
 - [使用頁面編輯器](/website/page-builder/)：設計頁面內容、版面與商品清單。
 - [重複使用版型與內容區塊](/website/reusable-content/)：保存設計及共用內容。
 - [新增與管理部落格文章](/website/blog/)：撰寫、預覽及發布文章。
+- [管理媒體庫](/website/media-library/)：上傳、重複使用、編輯及封存商店圖片與影片。
 
 ## 行銷
 
@@ -57,6 +63,12 @@ description: 查找商店設定、商品、訂單、會員、網站設計、行�
 ## 數據分析
 
 - [查看及了解商店報表](/analytics/reports/)：了解訂單、收款、商品、顧客及退款指標。
+
+## 帳號與支援
+
+- [保護商店後台帳號](/account/account-security/)：個人資料、Google 登入及雙重驗證。
+- [管理商店方案與帳務](/account/billing/)：查看方案、綁卡、管理續費及交易服務費。
+- [聯絡 NOW Store 客服](/account/support/)：建立案件、補充資料及查看回覆。
 
 ## AI 協作
 

@@ -21,6 +21,7 @@ export default defineConfig({
         { label: '網站設計', items: [{ autogenerate: { directory: 'website' } }] },
         { label: '行銷', items: [{ autogenerate: { directory: 'marketing' } }] },
         { label: '數據分析', items: [{ autogenerate: { directory: 'analytics' } }] },
+        { label: '帳號與支援', items: [{ autogenerate: { directory: 'account' } }] },
         { label: 'AI 協作', items: [{ autogenerate: { directory: 'ai' } }] },
       ],
     }),
