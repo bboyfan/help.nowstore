@@ -11,6 +11,7 @@ export default defineConfig({
       locales: {
         root: { label: '繁體中文', lang: 'zh-TW' },
       },
+      customCss: ['./src/styles/custom.css'],
       sidebar: [
         { label: '首頁', slug: '' },
         { label: '開始使用', items: [{ autogenerate: { directory: 'getting-started' } }] },
