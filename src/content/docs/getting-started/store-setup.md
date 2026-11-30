@@ -1,6 +1,6 @@
 ---
 title: 開始設定商店
-description: 依序完成商店資料、銷售市場、商品、網站及付款配送設定，並確認開始接單前的準備事項。
+description: 從建立商店到完成第一筆訂單的設定順序、每個階段的完成條件，以及開始接單前的檢查。
 sidebar:
   order: 1
 ---
@@ -9,17 +9,23 @@ sidebar:
 
 如果還沒有商店，請先依[建立商店與登入帳號](/getting-started/register-login/)建立帳號及商店。
 
-## 開始接單前的準備
+## 從建立商店到完成第一筆訂單
 
-- [設定商店基本資料與政策](/settings/general/)：確認商店名稱、聯絡方式及購物政策。
-- [設定銷售市場與交易幣別](/settings/sales-markets/)：在新增商品前，確認主要交易幣別及銷售國家。
-- [新增與管理商品](/products/add-products/)：確認商品價格、庫存、圖片與發布狀態。
-- [選擇與管理主題](/website/themes/)及[設定商店首頁](/website/pages/#設定商店首頁)：確認顧客可以開啟商店並找到商品。
-- 若使用第三方金流、物流或電子發票，先完成[服務串接](/settings/provider-connections/)或[電子發票設定](/settings/electronic-invoices/)。
-- [設定付款方式](/settings/payment-methods/)與[設定配送方式與運費](/settings/shipping/)：依實際營運方式提供可用選項。
-- [設定發票處理方式](/settings/invoices/)及[查看系統通知](/settings/notifications/)：確認接單後如何處理發票及聯絡顧客。
-- 選填：[設定系統信件寄件地址](/settings/notification-sender/)，調整寄件名稱、回覆信箱或自有網域。
-- 選填：[設定自訂網域](/settings/domains/)，使用你自己的網域提供商店網站。
+依下列順序設定，每個階段完成後再進入下一步。前面的設定會影響後面的選項，例如交易幣別會影響商品價格，配送方式會影響可用的付款方式。
+
+| 階段 | 完成條件 | 相關文章 |
+| --- | --- | --- |
+| 1. 建立商店 | 已登入商店後台，左側選單底部顯示新商店名稱。 | [建立商店與登入帳號](/getting-started/register-login/)、[建立與切換商店](/getting-started/multiple-stores/) |
+| 2. 商店資料、銷售地區及交易幣別 | 商店名稱與客服聯絡方式已填寫；銷售國家及主要交易幣別已確認。新增商品前先決定幣別。 | [設定商店基本資料與政策](/settings/general/)、[設定銷售市場與交易幣別](/settings/sales-markets/) |
+| 3. 商品、價格及庫存 | 至少一個商品為 **已發布** 且 **店內上架**，每個要販售的規格都有價格及庫存或預購設定。 | [新增與管理商品](/products/add-products/)、[管理商品價格、庫存與預購](/products/inventory-and-pricing/) |
+| 4. 主題、首頁及外觀 | 已選定主題並設定商店首頁，前台可以從首頁找到商品。 | [選擇與管理主題](/website/themes/)、[自訂商店主題](/website/customize-theme/)、[新增與管理頁面](/website/pages/#設定商店首頁) |
+| 5. 付款與配送 | 至少啟用一種付款方式與一種配送方式；使用線上付款或第三方物流時，已完成服務串接。 | [設定金流與物流服務串接](/settings/provider-connections/)、[設定付款方式](/settings/payment-methods/)、[設定配送方式與運費](/settings/shipping/) |
+| 6. 發票、通知及購物政策 | 已決定發票處理方式；系統信件的寄件名稱與回覆信箱可以收到顧客回覆；退貨、隱私等政策頁已發布並連結。 | [設定發票處理方式](/settings/invoices/)、[設定系統信件寄件地址](/settings/notification-sender/)、[設定購物政策](/settings/general/#設定購物政策) |
+| 7. 確認前台購物與結帳 | 用實際的配送國家完成一次結帳測試，結帳頁顯示正確的金額、運費、付款及配送方式。 | [檢查顧客購物流程](#檢查顧客購物流程) |
+| 8. 接收第一筆訂單 | 訂單出現在 **訂單管理**，並能分辨訂單、付款與出貨狀態。 | [管理訂單](/orders/manage-orders/) |
+| 9. 收款、出貨及發票 | 已確認收款、完成出貨並處理發票。這三項需要分別操作，任何一項都不會自動完成另外兩項。 | [確認銀行轉帳收款](/orders/manage-orders/#確認銀行轉帳收款)、[安排出貨與託運追蹤](/orders/fulfillment/)、[處理訂單發票](/orders/invoice-adjustments/) |
+
+選填：[設定自訂網域](/settings/domains/)，使用你自己的網域提供商店網站。
 
 ## 確認商店設定狀態
 
