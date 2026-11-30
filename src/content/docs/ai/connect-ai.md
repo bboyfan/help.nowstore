@@ -39,3 +39,5 @@ sidebar:
 連結只適用於授權的商店；使用不同商店時，請確認 App 連結的是正確商店。
 
 了解可使用的店務情境，請參閱 [使用 AI 協助日常店務](/ai/daily-operations/)。
+
+實際加入外部 App 或使用手動 Token，請參閱[在 AI App 中加入 NOW Store](/ai/app-connections/)；每次操作的審查方式詳見[審查與核准 AI 操作](/ai/approve-actions/)。

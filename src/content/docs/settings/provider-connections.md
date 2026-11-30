@@ -11,17 +11,17 @@ NOW Store 支援多家金流、物流及電子發票供應商。你可以依商�
 
 | 供應商 | 金流 | 物流 | 電子發票 |
 | --- | --- | --- | --- |
-| ECPay 綠界 | 支援 | 支援 | 支援 |
-| NewebPay 藍新 | 支援 | 支援 | — |
-| PAYUNi | 支援 | 支援 | — |
-| SmilePay | 支援 | 支援 | — |
-| PayNow | 支援 | 支援 | — |
-| LINE Pay | 支援 | — | — |
-| TapPay | 支援 | — | — |
-| Amego 光貿 | — | — | 支援 |
-| ezPay | — | — | 支援 |
+| [ECPay 綠界](/providers/ecpay/) | 支援 | 支援 | 支援 |
+| [NewebPay 藍新](/providers/newebpay/) | 支援 | 支援 | — |
+| [PAYUNi](/providers/payuni/) | 支援 | 支援 | — |
+| [SmilePay](/providers/smilepay/) | 支援 | 支援 | — |
+| [PayNow](/providers/paynow/) | 支援 | 支援 | — |
+| [LINE Pay](/providers/linepay/) | 支援 | — | — |
+| [TapPay](/providers/tappay/) | 支援 | — | — |
+| [Amego 光貿](/providers/amego/) | — | — | 支援 |
+| [ezPay](/providers/ezpay/) | — | — | 支援 |
 
-支援某家供應商，不代表你已申請或啟用該供應商的所有付款、配送或發票服務。請先向供應商申請需要的服務並取得商家憑證；個別可選的服務以商店後台所列項目及你的服務合約為準。
+支援某家供應商，不代表你已申請或啟用該供應商的所有付款、配送或發票服務。請先向供應商申請需要的服務並取得商家憑證；個別服務以供應商目前提供的項目、商店後台所列的可用項目及你的服務合約為準。
 
 電子發票服務的連線與啟用方式另見[串接電子發票服務](/settings/electronic-invoices/)。
 

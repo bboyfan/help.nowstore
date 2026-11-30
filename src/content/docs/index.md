@@ -9,6 +9,8 @@ description: 查找商店設定、商品、訂單、會員、網站設計、行�
 
 ## 開始使用
 
+- [建立商店與登入帳號](/getting-started/register-login/)：註冊、建立第一間商店、登入與驗證。
+- [建立與切換商店](/getting-started/multiple-stores/)：使用同一帳號管理不同商店。
 - [開始設定商店](/getting-started/store-setup/)：依序完成設定，做好開始接單的準備。
 
 ## 商店設定
@@ -16,7 +18,7 @@ description: 查找商店設定、商品、訂單、會員、網站設計、行�
 - [設定商店基本資料與政策](/settings/general/)：設定商店識別、聯絡資訊、語系及購物政策。
 - [設定銷售市場與交易幣別](/settings/sales-markets/)：新增商品前，先確認商店的銷售國家與幣別。
 - [設定自訂網域](/settings/domains/)：管理自訂網域並確認可使用狀態。
-- [設定金流與物流服務串接](/settings/provider-connections/)：查看支援的供應商並設定連線與可用服務。
+- [設定金流與物流服務串接](/settings/provider-connections/)：查看九家供應商的個別串接教學，設定連線與可用服務。
 - [設定付款方式](/settings/payment-methods/)及[設定配送方式與運費](/settings/shipping/)：管理付款、配送、運費與免運門檻。
 - [限制特定商品的付款或配送方式](/settings/purchase-restrictions/)：設定不適用的付款或配送選項。
 - [設定發票處理方式](/settings/invoices/)及[串接電子發票服務](/settings/electronic-invoices/)：管理發票資訊、人工發票紀錄及電子發票服務。
@@ -33,12 +35,21 @@ description: 查找商店設定、商品、訂單、會員、網站設計、行�
 - [商品分類](/products/categories/)：以主分類及子分類整理商品。
 - [匯入與匯出商品](/products/import-products/)：批次新增或更新商品，並預覽匯入結果。
 
+- [大量編輯商品](/products/bulk-edit/)：批次修改商品資料、分類及狀態。
+- [管理商品價格、庫存與預購](/products/inventory-and-pricing/)：設定定價、庫存及預購。
+
 ## 訂單
 
 - [管理訂單](/orders/manage-orders/)：查找訂單、確認付款、記錄備註與取消訂單。
 - [手動建立訂單](/orders/manual-orders/)：代顧客建立訂單，設定配送及付款資訊。
 - [向顧客提供付款連結](/orders/payment-links/)：分享待付款訂單的連結，讓顧客完成付款。
 - [安排出貨與託運追蹤](/orders/fulfillment/)：記錄實際出貨、分批寄送與託運資料。
+
+- [更正訂單與配送及會員資料](/orders/correct-order/)：編輯聯絡及配送資料、綁定會員與營運標籤。
+- [記錄退款與退回庫存](/orders/refunds/)：記錄已完成的外部退款及庫存處理。
+- [建立物流單與列印貨運標籤](/orders/logistics-labels/)及[處理物流異常與補寄](/orders/shipment-recovery/)：建立、查詢物流單及補寄。
+- [批次處理、匯出與列印訂單](/orders/bulk-orders/)：選取待處理訂單並批次取號、出貨及匯出。
+- [處理訂單發票、作廢及折讓](/orders/invoice-adjustments/)：處理發票、折讓及查詢結果。
 
 ## 顧客
 
@@ -60,6 +71,8 @@ description: 查找商店設定、商品、訂單、會員、網站設計、行�
 - [建立與管理團購活動](/marketing/campaigns/)：設定活動商品、售價、庫存與時間。
 - [建立優惠活動與優惠碼](/marketing/promotions/)：建立折扣、贈品及免運，設定優惠併用規則。
 
+- [設定活動合作夥伴與分潤](/marketing/campaign-partners/)及[查看及分享活動報表](/marketing/campaign-reports/)：管理合作條件及活動銷售成果。
+
 ## 數據分析
 
 - [查看及了解商店報表](/analytics/reports/)：了解訂單、收款、商品、顧客及退款指標。
@@ -74,3 +87,6 @@ description: 查找商店設定、商品、訂單、會員、網站設計、行�
 
 - [連結 AI 與管理授權](/ai/connect-ai/)：選擇允許 AI 查詢或管理哪些商店資料。
 - [使用 AI 協助日常店務](/ai/daily-operations/)：查詢訂單、掌握店務狀態，並確認操作結果。
+- [管理 Store Memory](/ai/store-memory/)：建立、確認和更新供 AI 讀取的商店記憶。
+- [在 AI App 中加入 NOW Store](/ai/app-connections/)：設定 MCP 連線與手動 Token。
+- [審查與核准 AI 操作](/ai/approve-actions/)：審閱、核准、拒絕與追蹤操作結果。

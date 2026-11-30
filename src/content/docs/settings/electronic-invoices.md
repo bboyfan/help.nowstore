@@ -11,9 +11,9 @@ NOW Store 支援 ECPay 綠界、Amego 光貿及 ezPay 的電子發票服務。�
 
 | 電子發票供應商 | 設定畫面中的憑證欄位 |
 | --- | --- |
-| ECPay 綠界 | Merchant ID、HashKey、HashIV |
-| Amego 光貿 | Invoice ID、App key |
-| ezPay | Merchant ID、HashKey、HashIV |
+| [ECPay 綠界](/providers/ecpay/) | Merchant ID、HashKey、HashIV |
+| [Amego 光貿](/providers/amego/) | Invoice ID、App key |
+| [ezPay](/providers/ezpay/) | Merchant ID、HashKey、HashIV |
 
 發票憑證與金流、物流的憑證分開設定，請使用電子發票服務提供的資料。
 
@@ -35,3 +35,5 @@ NOW Store 支援 ECPay 綠界、Amego 光貿及 ezPay 的電子發票服務。�
 若開立結果待確認，請先查明原本的開立結果。在畫面提供向發票商查詢的操作時，可以先查詢；不要在結果不明時再次開立發票。若需要改由人工處理，仍須完成實際開立後才能登錄結果。
 
 若需要記錄已人工開立的發票，請參閱[記錄人工開立的發票](/settings/invoices/#記錄人工開立的發票)。
+
+作廢或折讓的操作請參閱[處理訂單發票、作廢及折讓](/orders/invoice-adjustments/)。

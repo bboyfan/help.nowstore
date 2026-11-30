@@ -14,7 +14,10 @@ export default defineConfig({
       sidebar: [
         { label: '首頁', slug: '' },
         { label: '開始使用', items: [{ autogenerate: { directory: 'getting-started' } }] },
-        { label: '商店設定', items: [{ autogenerate: { directory: 'settings' } }] },
+        { label: '商店設定', items: [
+          { autogenerate: { directory: 'settings' } },
+          { label: '供應商串接', items: [{ autogenerate: { directory: 'providers' } }], collapsed: true },
+        ] },
         { label: '商品', items: [{ autogenerate: { directory: 'products' } }] },
         { label: '訂單', items: [{ autogenerate: { directory: 'orders' } }] },
         { label: '顧客', items: [{ autogenerate: { directory: 'customers' } }] },
