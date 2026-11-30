@@ -1,6 +1,6 @@
 ---
 title: NOW Store 說明中心
-description: 查找商店設定、商品管理、訂單處理、會員及 AI 協作的操作指南。
+description: 查找商店設定、商品、訂單、會員、網站設計、行銷及 AI 協作的操作指南。
 ---
 
 你可以在 NOW Store 商店後台管理商品與日常店務，也可以在授權的範圍內使用 AI 協助工作。
@@ -26,6 +26,20 @@ description: 查找商店設定、商品管理、訂單處理、會員及 AI 協
 ## 顧客
 
 - [查看商店會員](/customers/members/)：查找已註冊會員及其訂單紀錄。
+
+## 網站設計
+
+- [選擇與管理主題](/website/themes/)：預覽及切換商店主題。
+- [自訂商店主題](/website/customize-theme/)：調整共用視覺樣式、頁首及頁尾。
+- [新增與管理頁面](/website/pages/)：建立、發布頁面及設定首頁。
+- [使用頁面編輯器](/website/page-builder/)：設計頁面內容、版面與商品清單。
+- [重複使用版型與內容區塊](/website/reusable-content/)：保存設計及共用內容。
+- [新增與管理部落格文章](/website/blog/)：撰寫、預覽及發布文章。
+
+## 行銷
+
+- [建立與管理團購活動](/marketing/campaigns/)：設定活動商品、售價、庫存與時間。
+- [建立優惠活動與優惠碼](/marketing/promotions/)：建立折扣、贈品及免運，設定優惠併用規則。
 
 ## AI 協作
 

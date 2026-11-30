@@ -17,6 +17,8 @@ export default defineConfig({
         { label: '商品', items: [{ autogenerate: { directory: 'products' } }] },
         { label: '訂單', items: [{ autogenerate: { directory: 'orders' } }] },
         { label: '顧客', items: [{ autogenerate: { directory: 'customers' } }] },
+        { label: '網站設計', items: [{ autogenerate: { directory: 'website' } }] },
+        { label: '行銷', items: [{ autogenerate: { directory: 'marketing' } }] },
         { label: 'AI 協作', items: [{ autogenerate: { directory: 'ai' } }] },
       ],
     }),
