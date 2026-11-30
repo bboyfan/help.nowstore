@@ -1,0 +1,12 @@
+# Keep official HTML pages as the canonical search URLs for readable Markdown.
+/index.md
+  Content-Type: text/markdown; charset=utf-8
+  Link: <https://help.nowstore.app/>; rel="canonical"
+
+/:section/*.md
+  Content-Type: text/markdown; charset=utf-8
+  Link: <https://help.nowstore.app/:section/:splat/>; rel="canonical"
+
+# Cloudflare Workers preview URLs are not search destinations.
+https://:version.:subdomain.workers.dev/*
+  X-Robots-Tag: noindex

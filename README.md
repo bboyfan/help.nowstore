@@ -2,6 +2,10 @@
 
 商家版 Help 使用 Astro Starlight，內容以台灣繁體中文撰寫。
 
+- [NOW Store 官方網站](https://nowstore.app/)
+- [NOW Store 說明中心](https://help.nowstore.app/)
+- [AI 文件索引（llms.txt）](https://help.nowstore.app/llms.txt)
+
 ## 開發
 
 使用 Node.js 24（LTS）。
@@ -18,7 +22,13 @@ npm run build
 
 先閱讀 [WRITING_GUIDE.md](WRITING_GUIDE.md) 與 [AGENTS.md](AGENTS.md)。商家文章存於 `src/content/docs/`，使用 Markdown frontmatter 的 `title`、`description`。H1 由網站產生；正文從段落或 H2 開始。
 
-功能尚未提供、規格未定，或關鍵操作尚無法確認時設為 `draft: true`，不納入正式建置、搜尋與 AI 索引。已提供且操作可確認的功能依正常使用情境完成文件；平台內部部署、外部驗收及寄送權限不構成文件發布門檻。確認可發布後移除草稿設定，並視需要在 `astro.config.mjs` 新增導覽分類。
+`draft: true` 僅排除網站建置、搜尋與 AI 索引，**不是保密機制**。未準備公開的內容、內部查證紀錄與真實商家或顧客資料，請留在私有工作區，不要提交至此 repo 的任何分支。已提供且操作可確認的功能依正常使用情境完成文件。
+
+若要回報文件錯誤或提出修改，請附上說明文章的網址及建議的文字；不要在公開 Issue 或 Pull Request 貼上密碼、金鑰、真實訂單或顧客個資。商店個別問題請使用[客服支援](https://help.nowstore.app/account/support/)。
+
+### 搜尋與 AI
+
+Starlight 依 `site` 產生正式網站的 sitemap；`public/robots.txt` 提供 sitemap 入口。Cloudflare 靜態資源的 `_headers` 將 Markdown 對應至正式 HTML 網址，並避免預覽網址被搜尋引擎收錄。
 
 同一份文章自動產生 HTML、相對應的 `.md` 文件與簡短的 `/llms.txt` 索引。首頁的 Markdown 位於 `/index.md`。不另維護一套 AI 正文。
 

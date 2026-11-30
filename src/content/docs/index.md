@@ -5,7 +5,7 @@ description: 查找商店設定、商品、訂單、會員、網站設計、行�
 
 你可以在 NOW Store 商店後台管理商品與日常店務，也可以在授權的範圍內使用 AI 協助工作。
 
-使用上方搜尋功能尋找問題，或依你要完成的工作閱讀以下說明。
+使用上方搜尋功能尋找問題，或依你要完成的工作閱讀以下說明。如果你還在評估開店，可以先到 [NOW Store 官方網站](https://nowstore.app/) 了解服務、[商店網站](https://nowstore.app/online-store/)、[AI 店務協作](https://nowstore.app/ai-commerce/)及[方案價格](https://nowstore.app/pricing/)。
 
 ## 開始使用
 
