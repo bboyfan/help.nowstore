@@ -85,6 +85,16 @@ Diátaxis 是輔助判斷文章目的的方法，不要求每個功能產出四�
 - 桌面與行動裝置操作相同時只寫一次；確實不同且兩者皆受支援時，分開標示並各自提供完整步驟。不要因參考 Shopify 而假設 NOW Store 有對應 App。
 - 必要的前置條件與風險放在執行該動作**之前**，不能只在文章末尾補充。
 
+### 讓複雜設定可以照著做
+
+當商家必須自行組合數個條件或理解數值關係才能完成工作（例如多規格、優惠、退款、網域、金物流串接），只列出按鈕或要求「依需要設定」並不充分。參考 SHOPLINE 實際促銷範例及 DNS 欄位對照，補上最有代表性的情境。
+
+- 從商家目標開始，例如全店滿千享 9 折、退回訂單中的一件商品、讓顧客能使用特定付款方式。指出必要前提，依實際欄位及選項給出可直接執行的設定值，並說明預期與核對方式。
+- 範例以虛構商品、網域、金額及情境呈現；清楚區分範例值、需使用商家自己的值與平台的固定值，不把示例當成系統預設或必要條件。
+- 多條件有不同結果時，可用「條件｜設定｜結果」或「狀態｜代表什麼｜接下來的動作」等表格。資料型欄位如 DNS 的中英文對照、主機名稱及值，與狀態區分或共同儲存方式也適合使用表格；不要將有先後順序的操作硬塞進表格。
+- 涉及優惠、金額、庫存、商店公開狀態或外部服務時，使用符合條件與不符合條件的代表情境，說明結果如何改變。在適用時指出先確認原操作而非重複執行。
+- 範例與前後步驟共同構成完整任務。共用操作只寫一次，個別情境補不同的設定；簡單任務不為了符合規範增加無用的範例。若篇幅過長且各情境可獨立完成，再拆成相互連結的子頁。
+
 ## 5. 語氣與台灣用詞
 
 使用清楚、自然、專業的台灣繁體中文（zh-TW）。以「你」稱呼商家，能省略主詞就省略。採主動語態、簡短句子和段落，避免過度口語、客服官腔、誇大及促銷。
@@ -172,7 +182,7 @@ Shopify Help 在相關操作附近加入 Sidekick 協助方式，另外維護 AI
 
 ### 截圖與影片
 
-以文字操作為主。只有在介面難以定位、關係複雜或前台效果確實需要視覺說明時才使用當前版本的截圖，且依專案規則取得；不為每步固定配圖。圖片提供描述性替代文字，使用已去識別化的示例；影片不得取代步驟。沒有可用畫面則使用已查證的 UI 文字，不生成或沿用不正確的畫面。
+以文字操作為主。只有在介面難以定位、關係複雜或前台效果確實需要視覺說明時才使用當前版本的截圖，且依專案規則取得；不為每步固定配圖。圖片提供描述性替代文字，使用已去識別化的示例；影片不得取代步驟。沒有可用畫面則使用已查證的 UI 文字，不生成或沿用不正確的畫面。能用欄位對照或狀態表清楚說明的關係，不需為模仿其他平台而額外截圖。避免在多篇文章保存同一張容易過時的畫面。
 
 ## 9. 從 NOW Store codebase 產出與維護
 
@@ -194,7 +204,7 @@ Shopify Help 只決定寫法，NOW Store 的行為必須從自身產品查證。
 ### 交付前確認
 
 - [ ] 開頭直接回答主要問題；文章粒度、步驟、連結與用詞清楚。
-- [ ] 實際 UI、條件、操作結果與重要例外已根據 NOW Store 核對。
+- [ ] 實際 UI、條件、操作結果與重要例外已根據 NOW Store 核對；複雜設定有足夠的具體情境、必要欄位及可辨識的結果。
 - [ ] 沒有誇大功能、錯置付款/出貨/核准狀態或遺漏重大風險。
 - [ ] 讀者與 Agent 能從有關小節取得答案；沒有重複、假資料、無效連結或私人資訊。
 
@@ -208,6 +218,9 @@ Shopify Help 只決定寫法，NOW Store 的行為必須從自身產品查證。
 | --- | --- |
 | [Managing orders](https://help.shopify.com/en/manual/fulfillment/managing-orders) | 總覽先說明工作，再連到具體任務；不用在總覽重寫操作。 |
 | [Adding and updating products](https://help.shopify.com/en/manual/products/add-update-products/) | 合併相關任務，以短說明、獨立步驟、選填及就近提醒組織文章。 |
+| [Refunding orders](https://help.shopify.com/zh-TW/manual/fulfillment/managing-orders/refunding-orders) | 分開說明全額、部分退款、庫存處理和風險，不把不同業務操作互相推定。 |
+| [Discount combinations](https://help.shopify.com/zh-TW/manual/discounts/discount-combinations) | 以情境表呈現可否併用、限制及疑難排解；實際優惠規則必須另行查證。 |
+| [Configuring third-party payment providers](https://help.shopify.com/zh-TW/manual/payments/third-party-providers/configuring-providers)／[Connect a third-party domain manually](https://help.shopify.com/zh-TW/manual/domains/add-a-domain/connecting-domains/connect-domain-manual) | 將啟用、前置設定、已完成的判斷和疑難排解組織成完整任務。 |
 | [Editing orders](https://help.shopify.com/en/manual/fulfillment/managing-orders/editing-orders)／[Editing products in an order](https://help.shopify.com/en/manual/fulfillment/managing-orders/editing-orders/products) | 先說明操作影響；複雜限制集中管理，各任務說明必要的後續處理。 |
 | [How order statuses work](https://help.shopify.com/en/manual/fulfillment/managing-orders/order-status) | 依不同業務狀態分節，表格說明意義及待處理動作。 |
 | [Troubleshooting checkout payment issues](https://help.shopify.com/en/manual/checkout-settings/troubleshooting-checkout-payments) | 依訊息、症狀及影響範圍分流診斷，說明何時查詢第三方或聯絡支援。 |
@@ -217,7 +230,7 @@ Shopify Help 只決定寫法，NOW Store 的行為必須從自身產品查證。
 
 ### 台灣使用情境與 Agent 閱讀的補充資料
 
-台灣平台僅用於檢查在地術語、閱讀習慣及例外情境；不作為強制文章模板。
+台灣平台用於檢查在地術語、閱讀習慣及例外情境，也參考 SHOPLINE 的[優惠設定範例](https://support.shoplineapp.com/hc/zh-tw/articles/208775796)及[網域設定](https://support.shoplineapp.com/hc/zh-tw/articles/900003319686)的具體營運情境與欄位對照；不作為強制文章模板。
 [WACA](https://www.waca.net/support/id/123)、[SHOPLINE](https://support.shoplineapp.com/hc/zh-tw/articles/208614546)、[CYBERBIZ](https://help.cyberbiz.io/ec/orders/basics/edit-order-content/)、[meepShop](https://supportmeepshop.com/knowledgebase/%E5%95%86%E5%93%81%E8%A6%8F%E6%A0%BC%E6%8E%92%E5%BA%8F/)、[SurveyCake](https://www.surveycake.com/help-center/setup)、[Ragic](https://www.ragic.com/intl/zh-TW/doc/37/creating-a-ragic-sheet)、[Portaly](https://portaly.cc/blog/digital-goods)。
 
 其他補充：[Diátaxis](https://diataxis.fr/start-here/)、[llms.txt 提案](https://llmstxt.org/)。延續 2026-11-30 商家文件 Agent Handoff 中的任務導向、單一來源、錯誤處理、術語一致與 Agent 友善原則。上述資料為寫法參考，NOW Store 實際功能仍由自身來源證明。
