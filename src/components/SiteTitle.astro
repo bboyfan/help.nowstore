@@ -1,0 +1,44 @@
+---
+import wordmark from '../assets/now-wordmark.svg';
+
+const { siteTitleHref } = Astro.locals.starlightRoute;
+---
+
+<a href={siteTitleHref} class="site-title sl-flex">
+	<img src={wordmark.src} width={wordmark.width} height={wordmark.height} alt="" aria-hidden="true" />
+	<span class="title-divider" aria-hidden="true"></span>
+	<span class="title-label"><span class="sr-only">NOW Store </span>說明中心</span>
+</a>
+
+<style>
+	@layer starlight.core {
+		.site-title {
+			align-items: center;
+			gap: 0.625rem;
+			text-decoration: none;
+			white-space: nowrap;
+			min-width: 0;
+			color: var(--sl-color-white);
+		}
+		img {
+			height: 1.375rem;
+			width: auto;
+			display: block;
+			flex-shrink: 0;
+		}
+		.title-divider {
+			width: 1px;
+			height: 1.125rem;
+			background-color: var(--sl-color-hairline-light);
+			flex-shrink: 0;
+		}
+		.title-label {
+			font-size: 0.9375rem;
+			font-weight: 600;
+			letter-spacing: 0.01em;
+			color: var(--sl-color-white);
+			overflow: hidden;
+			text-overflow: ellipsis;
+		}
+	}
+</style>
