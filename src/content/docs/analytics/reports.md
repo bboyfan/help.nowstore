@@ -27,6 +27,8 @@ sidebar:
 | Order Count | 訂單數，包含取消的訂單。 |
 | Average Order Value | 非取消訂單的平均訂單金額。 |
 
+![營運報表頁面，上方為期間與活動篩選，下方以卡片顯示 Gross Order Value、Paid Revenue、Pending Revenue 等指標](../../../assets/screenshots/reports.webp)
+
 **注意：** 訂單累計收款依訂單成立期間計算，不等於該期間的實際入帳金額，也不等於扣除退款後的營收。
 
 ### 查看指定期間的確認收款
