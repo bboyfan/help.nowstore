@@ -1,20 +1,58 @@
-<a class="now-home-link" href="https://nowstore.app/">NOW Store 官網</a>
+<div class="now-header-actions">
+	<a class="now-header-button" href="https://nowstore.app/" aria-label="前往 NOW Store 官網">官網</a>
+	<a class="now-header-button now-header-button--primary" href="https://work.nowstore.app/login" aria-label="登入 NOW Store 商店後台">登入</a>
+</div>
 
 <style>
-	.now-home-link {
+	.now-header-actions {
+		display: flex;
+		align-items: center;
+		gap: 0.5rem;
+	}
+	.now-header-button {
 		display: inline-flex;
 		align-items: center;
+		justify-content: center;
+		min-height: 2.375rem;
+		padding-inline: 1rem;
+		border: 1px solid var(--sl-color-hairline);
+		border-radius: 999px;
+		background: var(--sl-color-bg);
+		color: var(--sl-color-white);
 		font-size: var(--sl-text-sm);
-		font-weight: 500;
-		color: var(--sl-color-gray-2);
+		font-weight: 600;
+		line-height: 1.4;
 		text-decoration: none;
 		white-space: nowrap;
-		padding: 0.35rem 0.65rem;
-		border-radius: 0.375rem;
-		transition: color 150ms ease, background-color 150ms ease;
+		transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease;
 	}
-	.now-home-link:hover {
+	.now-header-button:hover {
+		background: var(--sl-color-accent-low);
+		border-color: var(--sl-color-accent);
 		color: var(--sl-color-accent);
-		background-color: var(--sl-color-accent-low);
+	}
+	.now-header-button--primary {
+		background: var(--sl-color-accent);
+		border-color: var(--sl-color-accent);
+		color: var(--sl-color-text-invert);
+	}
+	.now-header-button--primary:hover {
+		background: var(--sl-color-accent-high);
+		border-color: var(--sl-color-accent-high);
+		color: var(--sl-color-text-invert);
+	}
+	@media (max-width: 49.999rem) {
+		.now-header-actions {
+			width: 100%;
+		}
+		.now-header-button {
+			flex: 1;
+			min-height: 2.75rem;
+		}
+	}
+	@media (prefers-reduced-motion: reduce) {
+		.now-header-button {
+			transition: none;
+		}
 	}
 </style>

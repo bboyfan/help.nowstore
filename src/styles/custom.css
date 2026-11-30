@@ -56,3 +56,28 @@
 :focus-visible {
   outline-color: var(--sl-color-accent);
 }
+
+/* Give the documentation navigation comfortable row and section spacing. */
+.sidebar-pane .sidebar-content .top-level > li + li {
+  margin-top: 0.95rem;
+}
+
+.sidebar-pane .sidebar-content .top-level a {
+  padding-block: 0.55rem;
+  line-height: 1.55;
+}
+
+.sidebar-pane .sidebar-content .top-level summary {
+  padding-block: 0.45rem;
+  line-height: 1.55;
+}
+
+.sidebar-pane .sidebar-content .top-level details > ul {
+  margin-block-start: 0.2rem;
+}
+
+.sidebar-pane .sidebar-content .top-level a:not([aria-current='page']):hover,
+.sidebar-pane .sidebar-content .top-level summary:hover {
+  background-color: var(--sl-color-accent-low);
+  border-radius: 0.25rem;
+}
