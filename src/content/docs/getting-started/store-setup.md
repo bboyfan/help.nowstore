@@ -13,15 +13,17 @@ sidebar:
 - [設定銷售市場與交易幣別](/settings/sales-markets/)：在新增商品前，確認主要交易幣別及銷售國家。
 - [新增與管理商品](/products/add-products/)：確認商品價格、庫存、圖片與發布狀態。
 - [選擇與管理主題](/website/themes/)及[設定商店首頁](/website/pages/#設定商店首頁)：確認顧客可以開啟商店並找到商品。
+- 若使用第三方金流、物流或電子發票，先完成[服務串接](/settings/provider-connections/)或[電子發票設定](/settings/electronic-invoices/)。
 - [設定付款方式](/settings/payment-methods/)與[設定配送方式與運費](/settings/shipping/)：依實際營運方式提供可用選項。
 - [設定發票處理方式](/settings/invoices/)及[查看系統通知](/settings/notifications/)：確認接單後如何處理發票及聯絡顧客。
+- 選填：[設定系統信件寄件地址](/settings/notification-sender/)，調整寄件名稱、回覆信箱或自有網域。
 - 選填：[設定自訂網域](/settings/domains/)，使用你自己的網域提供商店網站。
 
 ## 確認商店設定狀態
 
 在商店後台的設定中，開啟 **商店設定狀態**，查看 **必要設定**、**依所選服務確認** 與 **選用設定**。
 
-依各項提示處理尚未完成或待確認的設定。主要設定已完成，不代表所有外部服務都已通過正式交易驗證。
+依各項提示處理尚未完成或待確認的設定。如果使用第三方金流或物流，請另外確認你在該供應商的服務合約與啟用狀態。
 
 ## 檢查顧客購物流程
 

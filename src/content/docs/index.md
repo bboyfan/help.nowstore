@@ -16,9 +16,11 @@ description: 查找商店設定、商品、訂單、會員、網站設計、行�
 - [設定商店基本資料與政策](/settings/general/)：設定商店識別、聯絡資訊、語系及購物政策。
 - [設定銷售市場與交易幣別](/settings/sales-markets/)：新增商品前，先確認商店的銷售國家與幣別。
 - [設定自訂網域](/settings/domains/)：管理自訂網域並確認可使用狀態。
+- [設定金流與物流服務串接](/settings/provider-connections/)：查看支援的供應商並設定連線與可用服務。
 - [設定付款方式](/settings/payment-methods/)及[設定配送方式與運費](/settings/shipping/)：管理付款、配送、運費與免運門檻。
 - [限制特定商品的付款或配送方式](/settings/purchase-restrictions/)：設定不適用的付款或配送選項。
-- [設定發票處理方式](/settings/invoices/)：管理發票資訊與人工發票紀錄。
+- [設定發票處理方式](/settings/invoices/)及[串接電子發票服務](/settings/electronic-invoices/)：管理發票資訊、人工發票紀錄及電子發票服務。
+- [設定系統信件寄件地址](/settings/notification-sender/)：設定寄件顯示名稱、回覆信箱及自有網域。
 - [查看系統通知](/settings/notifications/)及[自訂系統信件外觀與內容](/settings/email-templates/)：管理寄送紀錄、信件品牌與模板。
 
 ## 商品
@@ -31,6 +33,7 @@ description: 查找商店設定、商品、訂單、會員、網站設計、行�
 
 - [管理訂單](/orders/manage-orders/)：查找訂單、確認付款、記錄備註與取消訂單。
 - [手動建立訂單](/orders/manual-orders/)：代顧客建立訂單，設定配送及付款資訊。
+- [向顧客提供付款連結](/orders/payment-links/)：分享待付款訂單的連結，讓顧客完成付款。
 - [安排出貨與託運追蹤](/orders/fulfillment/)：記錄實際出貨、分批寄送與託運資料。
 
 ## 顧客

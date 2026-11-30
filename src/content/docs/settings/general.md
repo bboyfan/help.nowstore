@@ -23,7 +23,7 @@ sidebar:
 | **LINE URL**、**Facebook**、**Instagram** | 商店社群帳號的連結。 |
 | **Address** | 商店地址。 |
 
-商店的聯絡信箱不同於系統信件實際使用的寄件地址。若要確認通知使用的寄件地址，請參閱[查看系統通知](/settings/notifications/)。
+商店的聯絡信箱不同於系統信件實際使用的寄件地址。若要確認通知使用的寄件地址，請參閱[設定系統信件寄件地址](/settings/notification-sender/)。
 
 ## 設定商店標誌
 
