@@ -1,0 +1,14 @@
+/* Minimal brand accent only. No custom fonts, no heavy overrides.
+   Prioritizes readability over matching nowstore.app exactly. */
+:root {
+  --sl-color-accent-low: #d4e3f8;
+  --sl-color-accent: #174EA6;
+  --sl-color-accent-high: #0F2747;
+
+  /* Slightly narrower content for long-form reading */
+  --sl-content-width: 45rem;
+}
+
+:root[data-theme='dark'] {
+  --sl-color-accent: #5b8def;
+}
