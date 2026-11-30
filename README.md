@@ -24,4 +24,6 @@ npm run build
 
 ## 部署
 
-建置命令：`npm run build`；靜態輸出目錄：`dist/`。可交由 Cloudflare Workers Static Assets 提供靜態網站。正式發布及自訂網域設定另行確認。預定 canonical URL 為 `https://help.nowstore.app`（見 `astro.config.mjs`）。
+使用 Cloudflare Workers Static Assets（Worker 名稱 `nowstore-help`，設定於 `wrangler.jsonc`），建置命令 `npm run build`、靜態輸出目錄 `dist/`，自訂網域為 `https://help.nowstore.app`（見 `astro.config.mjs`）。
+
+本機以 Workers 環境預覽：`npx wrangler dev`。推送至 `main` 分支時由 Cloudflare Workers Builds 自動執行 `npx wrangler deploy` 更新部署。
