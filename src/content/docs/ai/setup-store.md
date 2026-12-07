@@ -39,6 +39,8 @@ AI 可以建立頁面草稿、調整版面、文字、圖片及商品清單，�
 
 開啟頁面預覽，實際檢查電腦和手機版的文字、圖片、按鈕與連結，再決定是否發布。
 
+若想先建立可重複使用的品牌視覺規範（`DESIGN.md`）或用 AI 製作自訂主題，可參閱[使用官方 Agent Skills 與設計範本](/ai/agent-skills/)。
+
 相關操作：[選擇與管理主題](/website/themes/)、[自訂商店主題](/website/customize-theme/)、[使用頁面編輯器](/website/page-builder/)。
 
 ## 4. 完成商家設定
