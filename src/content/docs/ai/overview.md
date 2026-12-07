@@ -17,6 +17,8 @@ NOW Store 透過 MCP（Model Context Protocol，模型上下文協定）提供�
 4. 回到 AI App，詢問：「請確認目前連線的商店名稱、角色和可用功能，先不要修改任何資料。」
 5. 確認資料正確後，依[使用 AI 快速設定商店](/ai/setup-store/)開始準備商品與網站，或[使用 AI 協助日常店務](/ai/daily-operations/)處理已營運的商店。
 
+如果需要先制定品牌 `DESIGN.md` 視覺規範，或使用 AI 開發工具製作自訂主題與檢查商店排版，可查看[使用官方 Agent Skills 與設計範本](/ai/agent-skills/)。
+
 ## AI 可以協助哪些工作？
 
 以下是你可以在對話中提出的工作。實際可執行的操作取決於商店方案、你的成員角色、連線授權及 AI App 的能力。
