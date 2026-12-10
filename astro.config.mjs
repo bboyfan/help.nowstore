@@ -23,6 +23,7 @@ export default defineConfig({
       },
       sidebar: [
         { label: '首頁', slug: '' },
+        { label: '產品更新', link: 'https://nowstore.app/changelog/', attrs: { target: '_blank', rel: 'noopener noreferrer' } },
         { label: '開始使用', items: [{ autogenerate: { directory: 'getting-started' } }] },
         { label: 'AI 協作', items: [{ autogenerate: { directory: 'ai' } }] },
         { label: '商店設定', items: [
